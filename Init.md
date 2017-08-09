@@ -5,7 +5,7 @@
  * Overview
    * Version: v1
    * Source code:
-     * [git](https://git.dev.qiwo.co/babycare/analytics)    
+     * [git](https://github.com/sailing2014/skin)    
 
  - - -
 
