@@ -16,7 +16,7 @@ Test API
 
  * Base URI
  
-    | ENV | Base URI | Comment |
+| ENV | Base URI | Comment |
 |---|---|---|
 |  Product | https://skin.x.com/v1 | |
 |  Test | https://test.skin.x.com/v1| |
