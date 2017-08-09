@@ -655,7 +655,7 @@ https://$BASE_URI/plan/skin:plan:5742bfc102761
 
     * days
 
-    | Field | Type | Value |
+| Field | Type | Value |
 |---|---|---|
 | step| integer | day sequence |
 | title| string| day title|
@@ -823,7 +823,7 @@ difficulty_level| int |  |
  * Method: GET
  * Parameters :
  
-    | Name| Data Type | Description |
+| Name| Data Type | Description |
 |---|---|---|
 | token | string(required) | access token | 
 |plan_id | string(required) | plan id | 
