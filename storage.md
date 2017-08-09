@@ -44,7 +44,7 @@ Storage API
 
  * Base URI
  
-    | ENV | Base URI | Comment |
+| ENV | Base URI | Comment |
 |---|---|---|
 |  Product | https://skin.x1.com/v1 | |
 |  Test | https://test.skin.x1.com/v1| |
