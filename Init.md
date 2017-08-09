@@ -39,7 +39,7 @@
    * [Tests](Test/ApiDocument)
    * [Oil Detect](Detect)   
    * [Plan](Plan)
-   * [Message](MessageCenter)   
+   * [Message](Message)   
    * [Products](Products)
    * [Article](article)
    * [Storage](storage)
