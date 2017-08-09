@@ -36,7 +36,7 @@
  *  API LIST( for APP)
    * [User Center](UserCenter)
    * [Points](Points)
-   * [Tests](Test/ApiDocument)
+   * [Tests](Test)
    * [Oil Detect](Detect)   
    * [Plan](Plan)
    * [Message](Message)   
