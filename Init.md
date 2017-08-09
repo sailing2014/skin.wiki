@@ -20,20 +20,7 @@
    * [Flowchart](AnalyticsService/Flowchart)
 
 - - -
-
- * Systems
-   * [User Center](UC)
-   * [Points](Points)
-   * [Tests](Test)
-   * [Oil Detect](Detect)   
-   * [Plan](Plan)
-   * [Message](Message)   
-   * [Products](Products)
-   * [Article](article)
-   * [Storage](storage)
-
-- - -
-
+ 
  * Test
    * [Test Url](AnalyticsService/TestUrl)
 
