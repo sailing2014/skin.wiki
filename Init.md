@@ -24,7 +24,7 @@
  * Systems
    * [User Center](System/UC)
    * [Points](System/Points)
-   * [Tests] (System/Test)
+   * [Tests](System/Test)
    * [Oil Detect](System/Detect)   
    * [Plan](System/Plan)
    * [Message](System/Message)   
@@ -49,7 +49,7 @@
  *  API LIST( for APP)
    * [User Center](System/UserCenter/ApiDocument)
    * [Points](System/Points/ApiDocument)
-   * [Tests] (System/Test/ApiDocument)
+   * [Tests](System/Test/ApiDocument)
    * [Oil Detect](System/Detect)   
    * [Plan](System/Plan/ApiDocument)
    * [Message](System/MessageCenter/ApiDocument)   
