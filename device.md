@@ -82,7 +82,7 @@ curl -X GET -H "Content-Type: application/json" -H "token: sess::03b5fd1f856163b
 }
 ```
 
-### 3. check binding status while binding device###
+### 3. check binding status while binding device ###
 
 ```
 GET /v1/device/check
